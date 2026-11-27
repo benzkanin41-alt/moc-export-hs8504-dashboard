@@ -18,13 +18,13 @@ https://benzkanin41-alt.github.io/moc-export-hs8504-dashboard/
 - HS Code: `8504`
 - HS version: `2022`
 - Product name from MOC: `8504 : หม้อแปลงไฟฟ้า เครื่องเปลี่ยนไฟฟ้าชนิดอยู่คงที่ (สแตติกคอนเวอร์เตอร์) (เช่น เครื่องกลับกระแสไฟฟ้า) และตัวเหนี่ยวนา`
-- Coverage: `2021-01` ถึง `2026-09`
-- Latest source month: `ก.ย. 2569`
+- Coverage: `2021-01` ถึง `2026-10`
+- Latest source month: `ต.ค. 2569`
 
 ## Validation
 
-- Months fetched: `69`
-- Country-month rows: `7,518`
+- Months fetched: `70`
+- Country-month rows: `7,642`
 - Max value reconciliation diff: `0.0`
 - Max quantity reconciliation diff: `0.0`
 - Unmapped country IDs: none
