@@ -8,8 +8,8 @@
     "endpoint": "https://tradereport.moc.go.th/stat/reporthscodeexport01/result",
     "source": "Thailand's Trade Statistic, Ministry of Commerce",
     "sourceNote": "ข้อมูลล่าสุดตามหน้า MOC reporthscodeexport01",
-    "appBundleId": "4c12b849af836521597688d6398bd9e7",
-    "fetchedAtUtc": "2026-11-27T05:13:00+00:00",
+    "appBundleId": "934fdf07b5040684cf6b4ef2c6ef76b3",
+    "fetchedAtUtc": "2026-12-25T04:14:20+00:00",
     "startPeriod": "2021-01",
     "latestPeriod": "2026-10",
     "latestYear": 2026,
@@ -88789,7 +88789,7 @@
       "countryName": "จีน",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 286933456.0,
+      "value": 286490719.0,
       "quantity": 0.0
     },
     {
@@ -89751,7 +89751,7 @@
       "countryName": "มาเลเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 599800244.0,
+      "value": 599800243.0,
       "quantity": 0.0
     },
     {
@@ -89790,7 +89790,7 @@
       "countryName": "เวียดนาม",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 275978633.0,
+      "value": 275978632.0,
       "quantity": 0.0
     },
     {
@@ -89842,7 +89842,7 @@
       "countryName": "อินเดีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 102467732.0,
+      "value": 102467718.0,
       "quantity": 0.0
     },
     {
@@ -89998,7 +89998,7 @@
       "countryName": "แอฟริกาใต้",
       "continentId": "1E",
       "continentName": "ทวีปแอฟริกา",
-      "value": 22269538.0,
+      "value": 22269457.0,
       "quantity": 0.0
     },
     {
@@ -90011,7 +90011,7 @@
       "countryName": "บราซิล",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 27106951.0,
+      "value": 27106905.0,
       "quantity": 0.0
     },
     {
@@ -90063,7 +90063,7 @@
       "countryName": "ออสเตรเลีย",
       "continentId": "1F",
       "continentName": "ทวีปออสเตรเลีย",
-      "value": 29080130.0,
+      "value": 29079854.0,
       "quantity": 0.0
     },
     {
@@ -90167,7 +90167,7 @@
       "countryName": "อาร์เจนตินา",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 6729410.0,
+      "value": 6728878.0,
       "quantity": 0.0
     },
     {
@@ -90843,7 +90843,7 @@
       "countryName": "สหรัฐอเมริกา",
       "continentId": "1C",
       "continentName": "ทวีปอเมริกาเหนือ",
-      "value": 9275509282.0,
+      "value": 9275509048.0,
       "quantity": 0.0
     },
     {
@@ -90908,7 +90908,7 @@
       "countryName": "มาเลเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 559841980.0,
+      "value": 559841967.0,
       "quantity": 0.0
     },
     {
@@ -90934,7 +90934,7 @@
       "countryName": "เวียดนาม",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 348597154.0,
+      "value": 348597153.0,
       "quantity": 0.0
     },
     {
@@ -91051,7 +91051,7 @@
       "countryName": "โปแลนด์",
       "continentId": "1B",
       "continentName": "ทวีปยุโรป",
-      "value": 119244928.0,
+      "value": 120489033.0,
       "quantity": 0.0
     },
     {
@@ -91077,7 +91077,7 @@
       "countryName": "ฟิลิปปินส์",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 35139658.0,
+      "value": 35139656.0,
       "quantity": 0.0
     },
     {
@@ -91194,7 +91194,7 @@
       "countryName": "ออสเตรเลีย",
       "continentId": "1F",
       "continentName": "ทวีปออสเตรเลีย",
-      "value": 29093962.0,
+      "value": 29093601.0,
       "quantity": 0.0
     },
     {
@@ -91220,7 +91220,7 @@
       "countryName": "แอฟริกาใต้",
       "continentId": "1E",
       "continentName": "ทวีปแอฟริกา",
-      "value": 8403004.0,
+      "value": 8402005.0,
       "quantity": 0.0
     },
     {
@@ -91233,7 +91233,7 @@
       "countryName": "บราซิล",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 11875016.0,
+      "value": 11874040.0,
       "quantity": 0.0
     },
     {
@@ -91298,7 +91298,7 @@
       "countryName": "อาร์เจนตินา",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 14087029.0,
+      "value": 14085955.0,
       "quantity": 0.0
     },
     {
@@ -92143,7 +92143,7 @@
       "countryName": "มาเลเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 717929091.0,
+      "value": 717937077.0,
       "quantity": 0.0
     },
     {
@@ -92169,7 +92169,7 @@
       "countryName": "เวียดนาม",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 398124098.0,
+      "value": 398124093.0,
       "quantity": 0.0
     },
     {
@@ -92247,7 +92247,7 @@
       "countryName": "อินเดีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 177177023.0,
+      "value": 177177019.0,
       "quantity": 0.0
     },
     {
@@ -92325,7 +92325,7 @@
       "countryName": "ฟิลิปปินส์",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 32784779.0,
+      "value": 32784772.0,
       "quantity": 0.0
     },
     {
@@ -92429,7 +92429,7 @@
       "countryName": "อินโดนีเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 20032595.0,
+      "value": 20032592.0,
       "quantity": 0.0
     },
     {
@@ -92442,7 +92442,7 @@
       "countryName": "ออสเตรเลีย",
       "continentId": "1F",
       "continentName": "ทวีปออสเตรเลีย",
-      "value": 16824966.0,
+      "value": 16824827.0,
       "quantity": 0.0
     },
     {
@@ -92455,7 +92455,7 @@
       "countryName": "แอฟริกาใต้",
       "continentId": "1E",
       "continentName": "ทวีปแอฟริกา",
-      "value": 21837156.0,
+      "value": 21837137.0,
       "quantity": 0.0
     },
     {
@@ -92468,7 +92468,7 @@
       "countryName": "บราซิล",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 16150500.0,
+      "value": 16150398.0,
       "quantity": 0.0
     },
     {
@@ -92520,7 +92520,7 @@
       "countryName": "อาร์เจนตินา",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 13934944.0,
+      "value": 13934903.0,
       "quantity": 0.0
     },
     {
@@ -92728,7 +92728,7 @@
       "countryName": "ปากีสถาน",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 660726.0,
+      "value": 660717.0,
       "quantity": 0.0
     },
     {
@@ -93469,7 +93469,7 @@
       "countryName": "ญี่ปุ่น",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 406870957.0,
+      "value": 406870703.0,
       "quantity": 0.0
     },
     {
@@ -93482,7 +93482,7 @@
       "countryName": "เวียดนาม",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 341572069.0,
+      "value": 341573288.0,
       "quantity": 0.0
     },
     {
@@ -93508,7 +93508,7 @@
       "countryName": "สิงคโปร์",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 238208343.0,
+      "value": 238184205.0,
       "quantity": 0.0
     },
     {
@@ -93547,7 +93547,7 @@
       "countryName": "อินเดีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 219651245.0,
+      "value": 219651177.0,
       "quantity": 0.0
     },
     {
@@ -93729,7 +93729,7 @@
       "countryName": "อินโดนีเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 17267932.0,
+      "value": 17267929.0,
       "quantity": 0.0
     },
     {
@@ -93768,7 +93768,7 @@
       "countryName": "แอฟริกาใต้",
       "continentId": "1E",
       "continentName": "ทวีปแอฟริกา",
-      "value": 17728853.0,
+      "value": 17724471.0,
       "quantity": 0.0
     },
     {
@@ -93794,7 +93794,7 @@
       "countryName": "ออสเตรเลีย",
       "continentId": "1F",
       "continentName": "ทวีปออสเตรเลีย",
-      "value": 6272884.0,
+      "value": 6272745.0,
       "quantity": 0.0
     },
     {
@@ -93807,7 +93807,7 @@
       "countryName": "บราซิล",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 15839304.0,
+      "value": 15838100.0,
       "quantity": 0.0
     },
     {
@@ -93833,7 +93833,7 @@
       "countryName": "อาร์เจนตินา",
       "continentId": "1D",
       "continentName": "ทวีปอเมริกาใต้",
-      "value": 4812483.0,
+      "value": 4813012.0,
       "quantity": 0.0
     },
     {
@@ -102763,9 +102763,9 @@
       "year": 2026,
       "month": 1,
       "quarter": 1,
-      "value": 17252488171.0,
+      "value": 17252045434.0,
       "quantity": 0.0,
-      "ytdValue": 17252488171.0,
+      "ytdValue": 17252045434.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102773,9 +102773,9 @@
       "year": 2026,
       "month": 2,
       "quarter": 1,
-      "value": 18660248420.0,
+      "value": 18660247469.0,
       "quantity": 0.0,
-      "ytdValue": 35912736591.0,
+      "ytdValue": 35912292903.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102783,9 +102783,9 @@
       "year": 2026,
       "month": 3,
       "quarter": 1,
-      "value": 19316393092.0,
+      "value": 19317633537.0,
       "quantity": 0.0,
-      "ytdValue": 55229129683.0,
+      "ytdValue": 55229926440.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102793,9 +102793,9 @@
       "year": 2026,
       "month": 4,
       "quarter": 2,
-      "value": 18376480936.0,
+      "value": 18376488593.0,
       "quantity": 0.0,
-      "ytdValue": 73605610619.0,
+      "ytdValue": 73606415033.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102803,9 +102803,9 @@
       "year": 2026,
       "month": 5,
       "quarter": 2,
-      "value": 19746359068.0,
+      "value": 19746330628.0,
       "quantity": 0.0,
-      "ytdValue": 93351969687.0,
+      "ytdValue": 93352745661.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102815,7 +102815,7 @@
       "quarter": 2,
       "value": 22941028941.0,
       "quantity": 0.0,
-      "ytdValue": 116292998628.0,
+      "ytdValue": 116293774602.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102825,7 +102825,7 @@
       "quarter": 3,
       "value": 24920611642.0,
       "quantity": 0.0,
-      "ytdValue": 141213610270.0,
+      "ytdValue": 141214386244.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102835,7 +102835,7 @@
       "quarter": 3,
       "value": 26728532014.0,
       "quantity": 0.0,
-      "ytdValue": 167942142284.0,
+      "ytdValue": 167942918258.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102845,7 +102845,7 @@
       "quarter": 3,
       "value": 24136124215.0,
       "quantity": 0.0,
-      "ytdValue": 192078266499.0,
+      "ytdValue": 192079042473.0,
       "ytdQuantity": 0.0
     },
     {
@@ -102855,7 +102855,7 @@
       "quarter": 4,
       "value": 27550472349.0,
       "quantity": 0.0,
-      "ytdValue": 219628738848.0,
+      "ytdValue": 219629514822.0,
       "ytdQuantity": 0.0
     }
   ],

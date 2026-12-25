@@ -518,7 +518,8 @@
     const width = 920;
     const height = 360;
     const legendRows = Math.ceil(Math.min(series.length, 10) / 2);
-    const pad = { top: 34 + legendRows * 16, right: 22, bottom: 64, left: 74 };
+    const legendStep = 22;
+    const pad = { top: 50 + (legendRows - 1) * legendStep, right: 22, bottom: 64, left: 74 };
     const xMin = Math.min(...series.flatMap((one) => one.points.map((point) => point.periodSort)));
     const xMax = Math.max(...series.flatMap((one) => one.points.map((point) => point.periodSort)));
     let yMin = Math.min(...values);
@@ -602,7 +603,7 @@
         const row = Math.floor(index / 2);
         const col = index % 2;
         const lx = pad.left + col * 360;
-        const ly = 18 + row * 16;
+        const ly = 18 + row * legendStep;
         return `<g class="legend" transform="translate(${lx},${ly})">
           <rect width="10" height="10" rx="2" fill="${one.color}"></rect>
           <text x="16" y="10">${escapeHtml(one.name.slice(0, 38))}</text>

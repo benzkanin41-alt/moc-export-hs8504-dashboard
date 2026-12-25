@@ -20,6 +20,7 @@ https://benzkanin41-alt.github.io/moc-export-hs8504-dashboard/
 - Product name from MOC: `8504 : หม้อแปลงไฟฟ้า เครื่องเปลี่ยนไฟฟ้าชนิดอยู่คงที่ (สแตติกคอนเวอร์เตอร์) (เช่น เครื่องกลับกระแสไฟฟ้า) และตัวเหนี่ยวนา`
 - Coverage: `2021-01` ถึง `2026-10`
 - Latest source month: `ต.ค. 2569`
+- [MOC revision, 9 ธ.ค. 2569](https://tradereport.moc.go.th/th/documentpublish): ตรวจข้อมูล ม.ค. ถึง มิ.ย. 2569 และยอดสะสมถึง ต.ค. 2569 ใหม่แล้ว
 
 ## Validation
 
